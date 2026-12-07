@@ -1,0 +1,8 @@
+/STATUS.md
+/.review/
+/.agents/
+/.aws/
+/.codex/
+.env
+.env.*
+.DS_Store
