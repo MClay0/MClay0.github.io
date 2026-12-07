@@ -13,7 +13,7 @@ cp -R assets .review/preview/
 python3 -m http.server 4173 --bind 127.0.0.1 --directory .review/preview
 ```
 
-Open http://127.0.0.1:4173/. Repeat the copy commands after editing. The Fairway Exchange images are cropped captures of the demo catalog and product specifications. Both are static images of fictional inventory. Review the exact files before publication. Keep original captures and any private test evidence local.
+Open http://127.0.0.1:4173/. Repeat the copy commands after editing. The Fairway Exchange images are captures of the protected demo’s desktop category grid and mobile equipment section. Both are static images of fictional inventory. Review the exact files before publication. Keep original captures and any private test evidence local.
 
 ## Publish after owner approval
 
@@ -22,7 +22,8 @@ Open http://127.0.0.1:4173/. Repeat the copy commands after editing. The Fairway
 3. Stage the public files by name and review the staged changes.
 
    ```sh
-   git add .gitignore .nojekyll AGENTS.md README.md index.html assets/favicon.svg assets/site.css assets/site.js assets/fairway-catalog.png assets/fairway-specifications.png
+   git add .gitignore .nojekyll AGENTS.md README.md index.html assets/favicon.svg assets/site.css assets/site.js assets/fairway-equipment-desktop.webp assets/fairway-equipment-mobile.webp
+   git add -u -- assets/
    git diff --cached --check
    git diff --cached
    ```
