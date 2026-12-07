@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mason Clay | Software Development Portfolio</title>
-  <meta name="description" content="Mason Clay’s software development portfolio, featuring Shopify development, inventory migration and workflow automation.">
+  <title>Mason Clay | Software for Small Businesses</title>
+  <meta name="description" content="Mason Clay builds online stores, inventory tools and workflow automation for small businesses.">
   <link rel="canonical" href="https://mclay0.github.io/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Mason Clay | Software Development Portfolio">
-  <meta property="og:description" content="Shopify development, inventory migration and workflow automation.">
+  <meta property="og:title" content="Mason Clay | Software for Small Businesses">
+  <meta property="og:description" content="Online stores, inventory tools and workflow automation for small businesses.">
   <meta property="og:url" content="https://mclay0.github.io/">
   <meta name="twitter:card" content="summary">
   <meta name="theme-color" content="#101d2c">
@@ -22,9 +22,9 @@
     <div class="wrap header-row">
       <a class="brand" href="#top"><span class="monogram" aria-hidden="true">MC</span> Mason Clay</a>
       <nav aria-label="Main navigation">
-        <a href="#work">Work</a>
-        <a href="#capabilities">Capabilities</a>
-        <a href="#about">About</a>
+        <a href="#work">Case study</a>
+        <a href="#capabilities">What I build</a>
+        <a href="#about">Experience</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -32,13 +32,11 @@
   <main id="main" tabindex="-1">
     <section class="hero" aria-labelledby="intro-title">
       <div class="wrap hero-inner">
-        <p class="eyebrow">Software development portfolio</p>
-        <h1 id="intro-title">Mason Clay</h1>
-        <p class="hero-lead">E-commerce development<br class="desktop-break"> and workflow automation.</p>
-        <p class="hero-copy">I build Shopify storefronts and the tools behind them, from inventory migration to repeatable deployment.</p>
+        <h1 id="intro-title">Software for<br class="desktop-break"> small businesses</h1>
+        <p class="hero-copy">I’m Mason Clay. I build online stores and practical software that helps small teams organize inventory and automate repetitive work.</p>
         <div class="hero-actions">
-          <a class="button" href="#work">View featured project <span aria-hidden="true">↓</span></a>
-          <a class="text-link" href="https://github.com/MClay0">GitHub <span aria-hidden="true">↗</span></a>
+          <a class="button" href="#work">See the Fairway Exchange demo <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#capabilities">What I build <span aria-hidden="true">↓</span></a>
         </div>
       </div>
     </section>
@@ -49,53 +47,63 @@
       <div class="project">
         <div class="project-copy">
           <p class="project-label">Fictional Shopify demonstration</p>
-          <p class="project-intro">A golf equipment storefront with a custom catalog and a repeatable path from inventory data to Shopify.</p>
+          <p class="project-intro">Independent golf equipment resellers need to turn inventory lists into consistent product listings and help shoppers find clubs that fit. This demo puts both tasks in one Shopify workflow.</p>
           <a class="text-link" href="#case-study">Read the case study <span aria-hidden="true">↓</span></a>
         </div>
-        <figure class="project-figure">
-          <div class="diagram" role="img" aria-label="Inventory CSV records are validated and mapped before import into the Shopify catalog.">
-            <span>Inventory CSV</span><b>↓</b><span>Validate &amp; map</span><b>↓</b><span>Shopify catalog</span>
-          </div>
-          <figcaption>Illustrated catalog workflow</figcaption>
-        </figure>
+        <div class="project-gallery">
+          <figure>
+            <a href="assets/fairway-catalog.png" aria-label="View the full-size storefront catalog screenshot">
+              <img src="assets/fairway-catalog.png" width="1440" height="687" decoding="async" alt="Driver listings with filters for handedness, shaft flex and loft above the product grid.">
+            </a>
+            <figcaption>Storefront catalog and filters</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/fairway-specifications.png" aria-label="View the full-size club specifications screenshot">
+              <img src="assets/fairway-specifications.png" width="495" height="400" decoding="async" alt="Example driver listing with right-handed orientation, stiff shaft, 10.5 degrees of loft and good condition.">
+            </a>
+            <figcaption>Specifications on a product listing</figcaption>
+          </figure>
+        </div>
       </div>
       <div id="case-study" class="case-study">
         <div>
-          <h3>Storefront</h3>
-          <p>Customized Shopify’s Horizon theme with golf-specific filters, including handedness, loft and shaft flex, plus structured specifications on product pages.</p>
+          <h3>Help shoppers find a fit</h3>
+          <p>Filters for handedness, loft and shaft flex help shoppers narrow the catalog. Consistent product specifications make clubs easier to compare. The demo uses a customized Shopify Horizon theme.</p>
         </div>
         <div>
-          <h3>Inventory migration</h3>
-          <p>Built Python tooling to validate and map inventory records into Shopify import files and flag incomplete records for review.</p>
+          <h3>Catch gaps before listing</h3>
+          <p>A Python tool turns inventory records into a Shopify import file and flags incomplete entries for review, such as a club with missing handedness.</p>
         </div>
         <div>
-          <h3>Deployment</h3>
-          <p>Created reusable configuration for staging the theme and planning repeatable deployments.</p>
+          <h3>Repeat storefront updates</h3>
+          <p>Reusable configuration records how to prepare the storefront theme and plan updates so the same steps can be followed again.</p>
         </div>
-        <p class="validation"><strong>Demo verification</strong> A test order for shipping completed through Shopify’s test checkout. Pickup checkout and some cart stock edge cases remain unresolved.</p>
+        <p class="validation"><strong>About the demo</strong> The inventory is fictional, and commerce testing is ongoing.</p>
       </div>
     </section>
 
     <section class="skills section" id="capabilities" aria-labelledby="skills-title">
       <div class="wrap">
-        <h2 id="skills-title">Technical capabilities</h2>
+        <h2 id="skills-title">What I build</h2>
         <div class="skill-grid">
-          <div><h3>Shopify development</h3><p>Horizon theme customization, product specifications and catalog filtering.</p></div>
-          <div><h3>Python &amp; data migration</h3><p>Inventory validation, field mapping and import file generation.</p></div>
-          <div><h3>Automation &amp; deployment</h3><p>Scripted inventory workflows, repeatable theme staging and reusable deployment configuration.</p></div>
+          <div><h3>Online stores</h3><p>Shopify storefronts that help shoppers browse and compare products using the details that matter to them.</p></div>
+          <div><h3>Inventory and data tools</h3><p>Move spreadsheet data into a new system with repeatable imports and clear flags for records that need attention.</p></div>
+          <div><h3>Workflow automation</h3><p>Build small tools for recurring work, from checking incoming files to preparing website updates.</p></div>
         </div>
       </div>
     </section>
 
-    <div class="wrap section bottom-grid">
-      <section id="about" aria-labelledby="about-title">
-        <h2 id="about-title">About</h2>
-        <p>I’m Mason Clay, a software developer interested in how storefronts, catalog data and operational tools fit together. My projects pair customer-facing interfaces with tooling to make routine work easier to repeat.</p>
+    <div class="wrap section profile">
+      <section class="experience" id="about" aria-labelledby="about-title">
+        <h2 id="about-title">Experience</h2>
+        <p>My software engineering background includes production software, cloud infrastructure, data integration, APIs, and deployment automation. I bring that experience to both the tools people use and the systems that keep those tools running.</p>
+        <p>On Fairway Exchange, I connected the product details shoppers see with the inventory records a reseller needs to maintain. I used Python to prepare imports and reusable configuration to make storefront updates easier to repeat.</p>
       </section>
-      <section id="contact" aria-labelledby="contact-title">
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
         <h2 id="contact-title">Contact</h2>
-        <p>Find me and browse my public repositories on GitHub.</p>
-        <a class="text-link" href="https://github.com/MClay0">MClay0 on GitHub <span aria-hidden="true">↗</span></a>
+        <p>Have a software project in mind? Email me about what you’re looking to build or improve.</p>
+        <a class="text-link" href="mailto:mason_clay@outlook.com">mason_clay@outlook.com</a>
       </section>
     </div>
   </main>
